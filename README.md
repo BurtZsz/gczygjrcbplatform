@@ -54,23 +54,41 @@ git config core.sshCommand
 
 换机器时记得照上面两条重设一次，否则会卡在 `github.com:443` 连不上。
 
-## 每日更新流程（手动发布模式）
+## 每日更新流程（22:15 定时任务自动发布）
 
-1. 选品任务在云端抓取数据，整理成当日清单，追加进飞书文档。
-2. 当日条目整理成符合 `products.json` 结构的 JSON（含 `updated` 字段）。
-3. 确认后执行：
+1. 选品任务在本地电脑抓取数据，整理成当日清单，追加进飞书文档《AI教育电商-每日选品追踪》。
+2. 同一轮任务把当日条目生成符合 `products.json` 结构的 JSON（字段 date / name / cat / catLabel / price / desc / tags / verdict / source），存成仓库根目录下的 `当日选品-YYYY-MM-DD.json`。
+3. 执行：
 
 ```powershell
-.\同步选品到站点.ps1 -JsonPath '.\当日.json' -KeepHistory
+$env:GIT_SSH_COMMAND="ssh -o BatchMode=yes -o HostName=ssh.github.com -o Port=443 -o StrictHostKeyChecking=accept-new"
+.\同步选品到站点.ps1 -JsonPath '.\当日选品-YYYY-MM-DD.json' -KeepHistory
 ```
 
-脚本会校验必填字段、按「日期 + 名称」去重合并历史、提交并推送，Pages 随即自动重建。
+脚本会校验必填字段、按「日期 + 名称」去重合并历史、提交并推送，Pages 随即自动重建。发布后核对 <https://burt.team/product-tracking/> 顶部的「数据截至 YYYY-MM-DD，共 N 条」是否为当天、条数是否按当日新增递增。
 
 未加 `-KeepHistory` 时会整表覆盖，只在需要重建全量数据时用。
+
+## 从飞书全量补录
+
+飞书文档按月累积，站上数据可按章节重新解析：
+
+```powershell
+# 先把最新文档导出成 _doc.json（lark-cli docs +fetch --as user）
+python _import_since_1119.py   # 解析 11-19 之后的章节，与站上历史合并，自动重排
+```
+
+解析脚本只做机械转写：来源链接、价格原样保留，判断句截断到一句话；没有可靠出处的条目不要手工补进 JSON。
 
 ## 内容约定
 
 - 价格一律标公开信息口径，加一句「下单前二次核实」。
 - 白牌与品牌不同名不混用（例如「阿尔法」与「阿尔法蛋」）。
 - 涉及医疗器械属性的助行产品，必须标注资质待核。
+
+## 域名
+
+- 主入口：<https://burt.team>；`www.burt.team` 与 `http://` 均 301 到 https 主域。
+- 内部测试：<https://gczygjrcbplatform.pages.dev>，不要在正文里对外引用。
+- 各页 `<head>` 已加 canonical 指向 burt.team；新增页面请一并加上 ` <link rel="canonical" href="https://burt.team/路径/">`，否则 pages.dev 会被搜索引擎当成重复站点。
 
