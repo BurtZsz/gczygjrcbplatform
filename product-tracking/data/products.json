@@ -1,7 +1,647 @@
 {
-  "updated": "2026-11-26",
-  "note": "2026-11-26（星期四）选品 41 条，覆盖 AI 学习机/教具、AI 玩具与人形机器人、外骨骼助行、穿戴与桌面机器人；价格均为当日页面快照，以结算页为准。",
+  "updated": "2026-12-01",
+  "note": "2026-12-01（星期二）选品 39 条，覆盖 AI 学习机 17、AI 玩具与眼镜 16、外骨骼 6；价格均为当日至手价快照，以结算页为准。",
   "items": [
+    {
+      "date": "2026-12-01",
+      "name": "科大讯飞 C10",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥2,099（到手，挂牌 3,699）",
+      "desc": "10.1 英寸护眼大屏，小初高 AI 教材同步精准学，覆盖 3-18 岁。",
+      "tags": [
+        "电商",
+        "课程"
+      ],
+      "verdict": "2000 元档的“内容密度”标尺，我方整机定价须先打过它。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "科大讯飞 S90 / S90 Pro",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥3,499 起（日常 4,499）",
+      "desc": "AI 1对1 精准学 + 1对1 辅导，幼小初高全科，活动直降 1000。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "讯飞中段主力，促销节奏值得按周跟踪。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "科大讯飞 S30 Turbo",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥3,799（参考到手，另有 4,199 档）",
+      "desc": "AI 1对1 精准学 / 辅导 / 互动课，中高考同源技术。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "与 S90 形成 3,499–4,199 密档，自家产品互相挤。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "科大讯飞 P90",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥2,999（活动立减 300）",
+      "desc": "AI 1对1 精准学 + AI 答疑辅导，赠错题打印机。",
+      "tags": [
+        "电商",
+        "课程"
+      ],
+      "verdict": "入门段价格战样本，赠品已成标配。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-186607276"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "作业帮 T70 Ultra S",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥3,799",
+      "desc": "13.2 英寸护眼大屏、6+6+256G，AI 老师 1对1 诊断规划。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "3000-4000 档走量机型，配置堆料最猛。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/179620bd8c73723631dcb254a7a37c4bc1d5e1861a5afce490b4c13bcab0eb1b.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "作业帮 P60 2026 焕新版",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥2,698（国补到手）",
+      "desc": "12.2 英寸彩屏、6+256G，豆包 + DeepSeek 双模型，国补 85 折。",
+      "tags": [
+        "电商",
+        "课程"
+      ],
+      "verdict": "双大模型已成标配，不再是卖点。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-184870006"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "作业帮 P70",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥2,799（上新期限时）",
+      "desc": "新一代 AI 超级老师，内置资源全免费，国补立享 500。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "新品直接以 2,799 切入，验证“新品不定高价”。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-184870006"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "作业帮 S50 学练一体（墨水屏）",
+      "cat": "edu",
+      "catLabel": "墨水屏学练机",
+      "price": "¥5,998",
+      "desc": "4+128G 墨水屏、融合 DeepSeek 大模型、作业批改。",
+      "tags": [
+        "自用",
+        "课程"
+      ],
+      "verdict": "墨水屏是差异化赛道，可作我方“护眼”叙事的对标。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "小猿 P40 Ultra",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥3,899（补贴后，另有 3,299 档）",
+      "desc": "猿辅导 AI 学习机，政府补贴机型。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "同一机型补贴价差达 600，定价弹性极大。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "小猿 T6 / X6 2026 新品",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥7,999",
+      "desc": "AI 智能大屏学练机，全学段通用。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "旗舰段参照，证明 8000 元档仍有真实需求。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "步步高 X6",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥2,999 起",
+      "desc": "课本同步 + AI 作业工具，补贴后预估到手。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "步步高把入门线压进 3,000 元内。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-186607276"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "步步高 X7A",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥3,299（补贴预估，日常 3,499）",
+      "desc": "英语 AI 情境学 + AI 个性学精准练，附新东方宝典课程。",
+      "tags": [
+        "电商",
+        "课程"
+      ],
+      "verdict": "课程包打包售卖逻辑，与我方 PBL 可对照。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-186607276"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "步步高 S10 Air",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥4,499",
+      "desc": "2026 新款 AI 家教机，小学初中高中通用。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "中高端补位机型，价格带卡在 4,500。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-186607276"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "学而思 P4 焕新 / P5",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥4,199–4,876",
+      "desc": "学练一体，幼小初高 AI 全科辅导，限时 2 年只换不修。",
+      "tags": [
+        "电商",
+        "课程"
+      ],
+      "verdict": "以旧换新 + 服务承诺做溢价，是可抄的增值结构。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "学而思 T6 系列（标准/国际/Max）",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥6,899 / ¥8,699 / ¥11,999（首发价）",
+      "desc": "自然光护眼屏（SGS 高自然光相似度认证）、AI 诊断规划 + AI 双师互动课堂、“小思屏”表情助手。",
+      "tags": [
+        "自用",
+        "课程"
+      ],
+      "verdict": "唯一拿到信通院 AI 家教最高评级的机型，资质叙事必须绕开它。",
+      "source": {
+        "label": "好未来官方",
+        "url": "https://www.tal.com/zh-cn/news/detail/3039"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "京东方 BOE 小课屏 S40",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥4,899",
+      "desc": "类纸护眼屏，小初高课文同步，AI 启蒙。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "屏幕厂自己做学习机，护眼是硬底牌。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "小度 P20",
+      "cat": "edu",
+      "catLabel": "AI 学习机",
+      "price": "¥2,786",
+      "desc": "护眼大屏 + 高思教育内容，网课 / 早教英语。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "内容方与硬件方分账模式的现成样本。",
+      "source": {
+        "label": "淘宝逛一逛",
+        "url": "https://guangtao.taobao.com/topic-196765287"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "NOETIX Boomy 可编程人形",
+      "cat": "other",
+      "catLabel": "教育人形机器人",
+      "price": "$3,599（零售 $5,899）；EDU 版 $5,999（零售 $9,999）",
+      "desc": "97cm、21 自由度、1m/s 双足行走、Python/C++、ROS 2、手把手示教；EDU 版加 Jetson Orin NX（117 TOPS）+ RealSense D435i。",
+      "tags": [
+        "众筹",
+        "课程",
+        "自用"
+      ],
+      "verdict": "教育人形价格锚落到 2.6 万人民币，K12 采购逻辑会被改写。",
+      "source": {
+        "label": "Robot24",
+        "url": "https://robot24.com/china-s-noetix-launches-usd3-599-humanoid-crowdfunding-campaign"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Petoi Quaddle",
+      "cat": "other",
+      "catLabel": "桌面四足机器人",
+      "price": "众筹 $99–215（零售 $179–269）",
+      "desc": "四足桌面机器人，4 舵机弹簧腿、ESP32-S3、OpenCat 开源，Buddy/Scout 版带语音对话。",
+      "tags": [
+        "众筹",
+        "课程"
+      ],
+      "verdict": "开源可编程的百元级方案，是玩具线最省的对照品。",
+      "source": {
+        "label": "Dreaming of Robots",
+        "url": "https://dreamingofrobots.com/robot/quaddle"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "MIO AI 水晶球 AI 伙伴",
+      "cat": "other",
+      "catLabel": "AI 陪伴机器人",
+      "price": "早鸟 35,800 日元起（约 ¥1,700）",
+      "desc": "强化玻璃球体、长期记忆对话、情绪表情变化、语音控制 / 闹钟 / 备忘 / 语言学习。",
+      "tags": [
+        "自用",
+        "众筹"
+      ],
+      "verdict": "无屏形态做“陪伴感”，是做 AI 玩具可借的形态思路。",
+      "source": {
+        "label": "Mia 评测",
+        "url": "https://mia-cat.com/en/pet-robot/mioai-review/"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "芙福崽仔（豆包接入）毛绒陪伴",
+      "cat": "other",
+      "catLabel": "AI 毛绒玩具",
+      "price": "¥269",
+      "desc": "豆包语音对话、毛绒电子宠物、儿童情感陪伴。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "3000+ 付款，证明“毛绒 + 豆包”是现成爆款结构。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/7eaf0b7c464f957665b11b33bd73ad85e8d1079fd44483b8d152b936d5375e40faa03a6978f86629fdab35daa12718de.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "小智 ESP32-C3 语音套件",
+      "cat": "other",
+      "catLabel": "AI 玩具开发套件",
+      "price": "¥15.8",
+      "desc": "ESP32-C3 主控、AI 语音聊天、桌面机器人组合套件。",
+      "tags": [
+        "自用",
+        "电商"
+      ],
+      "verdict": "最低成本的“能跑通”验证板，打样首选。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/7eaf0b7c464f957665b11b33bd73ad85e8d1079fd44483b8d152b936d5375e40faa03a6978f86629fdab35daa12718de.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "第五代豆包小智机器狗",
+      "cat": "other",
+      "catLabel": "AI 玩具",
+      "price": "¥119",
+      "desc": "语音控制对话、儿童学习陪伴。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "百元档机器狗，纯走量品，无内容溢价空间。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/7eaf0b7c464f957665b11b33bd73ad85e8d1079fd44483b8d152b936d5375e40faa03a6978f86629fdab35daa12718de.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "1688 AI 双目屏机芯盒",
+      "cat": "other",
+      "catLabel": "AI 玩具机芯（货源）",
+      "price": "¥117（1000 盒起订）",
+      "desc": "双目 1.54 寸表情屏、WiFi+4G 双网、豆包 / ChatGPT 双端、语音交互。",
+      "tags": [
+        "电商",
+        "自用"
+      ],
+      "verdict": "白牌玩具的“眼睛 + 对话”整套方案已到百元档。",
+      "source": {
+        "label": "1688",
+        "url": "https://www.1688.com/jiage/-D6C7C4DCCDE6BEDFBBFAD0BE.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "1688 ESP32-C3 AI 对话开发板",
+      "cat": "other",
+      "catLabel": "AI 玩具机芯（货源）",
+      "price": "¥11.5",
+      "desc": "支持接入小智 / DeepSeek / 豆包 / Qwen，1 PCS 起订。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "单板即可打样，做样机的最快路径。",
+      "source": {
+        "label": "1688",
+        "url": "https://www.1688.com/chanpin/-C4A3BFE920D3EFD2F4B6D4BBB0.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "凌拓 AI 智能戒指",
+      "cat": "wear",
+      "catLabel": "AI 智能戒指",
+      "price": "¥499（众筹中，进度 29%，剩 6 天）",
+      "desc": "指尖 AI 心律、血压趋势记录，众筹中。",
+      "tags": [
+        "众筹"
+      ],
+      "verdict": "小件高毛利参照，但戒指品类众筹转化偏慢。",
+      "source": {
+        "label": "小米有品众筹",
+        "url": "https://m.xiaomiyoupin.com/w/crowdfundV3?_rt=weex&pageid=9433&pdl=youpin&sign=e50311198e28d0dff1c5d38d97ad1aee"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Rokid Glasses 2",
+      "cat": "wear",
+      "catLabel": "AI 眼镜",
+      "price": "¥3,699（国补到手 ¥3,199）",
+      "desc": "波导全彩显示、HDR 影像、AI 助手、杜比认证音效，国补 15%。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "带显示 AI 眼镜首个 3500 元档量产款。",
+      "source": {
+        "label": "央广网",
+        "url": "http://finance.cnr.cn/zghq/20261027/t20261027_527854620.shtml"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Rokid Color",
+      "cat": "wear",
+      "catLabel": "AI 眼镜",
+      "price": "¥4,999 / ¥5,499",
+      "desc": "0.16cc Micro-LED 全彩光机、55g；配套 Rokid Ring（¥1,699）以微手势控制。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "把交互从屏幕移到手指，是可借鉴的交互范式。",
+      "source": {
+        "label": "央广网",
+        "url": "http://finance.cnr.cn/zghq/20261027/t20261027_527854620.shtml"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "千问 AI 眼镜 N1",
+      "cat": "wear",
+      "catLabel": "AI 眼镜",
+      "price": "¥2,218 起（含国补）",
+      "desc": "5000 万像素、4K 录制、眼动交互、虹膜支付、健康监测、AI 任务助理。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "大厂把 AI 眼镜打到 2000 元档，配件生态会先起量。",
+      "source": {
+        "label": "慢慢买比价",
+        "url": "http://wap.manmanbuy.com/toppro/pro.aspx?id=1749"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "INMO GO3",
+      "cat": "wear",
+      "catLabel": "AI 眼镜",
+      "price": "¥2,379（国补到手；挂牌 4,299）",
+      "desc": "双目显示、261 种在线翻译、9 种离线翻译、提词、可换电池。",
+      "tags": [
+        "电商",
+        "自用"
+      ],
+      "verdict": "国补把 4000 档直接打到 2400，价格体系在塌。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/8470695d52be7c8f2b9cc46bb9b23a91.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "魅族 StarV Air2",
+      "cat": "wear",
+      "catLabel": "AI 眼镜",
+      "price": "¥1,999 起（政府补贴档）",
+      "desc": "44g、13 国语言互译、会议提词、导航、AI 记录助手。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "2000 元内 AI 眼镜已成事实，入门门槛消失。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/8470695d52be7c8f2b9cc46bb9b23a91.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "雷鸟 iO AI 眼镜",
+      "cat": "wear",
+      "catLabel": "AI 眼镜",
+      "price": "¥2,499",
+      "desc": "34g 双目显示、翻译 / 提词 / 录音，接入千问与 DeepSeek。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "最轻双目款，佩戴舒适度是这一代的分水岭。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/727b557c007fb3982d21be8ed9b210e86e08ef9c22ef5e032a3a9d3631e97ef7.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "极米 MemoMind One",
+      "cat": "wear",
+      "catLabel": "AI 眼镜",
+      "price": "¥2,999（12/1–15 到手）",
+      "desc": "无摄像头、双目显示、哈曼调音、录音 / 翻译 / 备忘，G-Mark 设计奖。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "用“无摄像头”做隐私卖点，家长场景可直接借的叙事。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/727b557c007fb3982d21be8ed9b210e86e08ef9c22ef5e032a3a9d3631e97ef7.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "联想来酷 行者 ONE 外骨骼",
+      "cat": "exo",
+      "catLabel": "消费级外骨骼",
+      "price": "¥6,999",
+      "desc": "1.8kg 镁合金、双髋独立驱动 38N·m 峰值、900W、助行效率 ≥45%、双电池 8 小时、15 秒穿脱，11-28 开售。",
+      "tags": [
+        "电商",
+        "自用"
+      ],
+      "verdict": "大厂品牌背书把消费级外骨骼正式拉到 7000 元档。",
+      "source": {
+        "label": "IT之家",
+        "url": "https://m.ithome.com/html/1034015.htm"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Addmotor Cybergen Cadens",
+      "cat": "exo",
+      "catLabel": "运动外骨骼",
+      "price": "$1,099",
+      "desc": "2.0kg、双 1000W 电机 40N·m、闭环 AI 步态引擎、15 英里续航，面向跑者与徒步。",
+      "tags": [
+        "众筹",
+        "电商"
+      ],
+      "verdict": "DTC 直卖绕开医疗器械监管，是最省事的出海路径。",
+      "source": {
+        "label": "The Robotics Media",
+        "url": "https://theroboticsmedia.com/article/addmotor-cybergen-exoskeleton-launch-consumer-price"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Addmotor Cybergen Carego",
+      "cat": "exo",
+      "catLabel": "助行外骨骼",
+      "price": "$1,299",
+      "desc": "同平台，四种模式含左右腿单独助力，面向银发代步。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "银发定位比运动款更好讲故事，复购与口碑链更长。",
+      "source": {
+        "label": "The Robotics Media",
+        "url": "https://theroboticsmedia.com/article/addmotor-cybergen-exoskeleton-launch-consumer-price"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "程天科技 GoGo-K Ultra",
+      "cat": "exo",
+      "catLabel": "助行外骨骼",
+      "price": "¥12,999（到手，挂牌 15,999）",
+      "desc": "1.7kg 碳纤维、膝关节减负 50%、上楼助力 +60%、支持单腿使用。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "国产医用级转消费级的高端锚点。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/033468389fd8593dea1f8a20bb2f9b7c75eaa64b6b20b3b4c2b10bb5f2cfee4c.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "海尔 云步Pro 外骨骼",
+      "cat": "exo",
+      "catLabel": "助行外骨骼",
+      "price": "¥10,999",
+      "desc": "下肢助力，云步系列家用版。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "家电渠道卖外骨骼，渠道成本结构值得单独算一遍。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/033468389fd8593dea1f8a20bb2f9b7c75eaa64b6b20b3b4c2b10bb5f2cfee4c.html"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Hypershell 极壳 XS 系列",
+      "cat": "exo",
+      "catLabel": "运动外骨骼",
+      "price": "¥13,000",
+      "desc": "AI 运动算法，上下楼 / 登山 / 骑行助力。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "出海品牌国内定价倒挂，跨区差价可做。",
+      "source": {
+        "label": "淘宝",
+        "url": "https://mobile-phone.taobao.com/chanpin/033468389fd8593dea1f8a20bb2f9b7c75eaa64b6b20b3b4c2b10bb5f2cfee4c.html"
+      }
+    },
     {
       "date": "2026-11-26",
       "name": "小猿 T6Pro",
