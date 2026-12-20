@@ -1,7 +1,401 @@
 {
-  "updated": "2026-12-05",
-  "note": "2026-12-05（星期六）选品 34 条：教育硬件与学习机 13、编程与开源教具 7、AI玩具机芯 2、人形机器人 2、AI眼镜与穿戴 4、外骨骼 3、众筹与本地方案 3。价格均为当日页面价快照，以结算页为准。",
+  "updated": "2026-12-20",
+  "note": "2026-12-20（星期日）选品 24 条：学习机/词典笔/听力宝 8、口语陪练与 AI 玩偶 5、编程积木教具 2、AI 戒指与眼镜 4、外骨骼与助行 5。价格均为当日页面价快照，以结算页为准。",
   "items": [
+    {
+      "date": "2026-12-20",
+      "name": "作业帮 T60 Ultra（8+8+256G）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥5,399（国补 500 元）",
+      "desc": "AI 双模型，一对一辅导，全科原题讲解，远程督学，护眼大屏学习平板。",
+      "tags": [
+        "电商",
+        "教育"
+      ],
+      "verdict": "5,000 档旗舰仍走量，盯它“一对一”是单问单答还是多轮追问，是直接竞品样本。",
+      "source": {
+        "label": "淘宝·作业帮学习机",
+        "url": "https://guangtao.taobao.com/topic-185850676"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "作业帮 T70 Ultra S（256G）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥5,399–5,999",
+      "desc": "AI 超级老师贴身家教，远程督学，配学习手表/AI 工牌/词典笔套装。",
+      "tags": [
+        "电商",
+        "自用"
+      ],
+      "verdict": "把词典笔、工牌做成硬件套装，卖的是陪伴体系而非单机，值得拆套装结构。",
+      "source": {
+        "label": "淘宝·作业帮学习机",
+        "url": "https://guangtao.taobao.com/topic-185850676"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "作业帮 S50 墨水屏学练机",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥2,334",
+      "desc": "二代高刷护眼墨水屏，4+128G，小学初中高中通用，AI 学练一体。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "墨水屏学练机下探到 2,300 档，护眼屏不再是溢价点。",
+      "source": {
+        "label": "淘宝·作业帮学习机",
+        "url": "https://guangtao.taobao.com/topic-185850676"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "阿尔法艾学派 2026 词典笔（5.0 寸）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥148–177（1000–2000+ 付款）",
+      "desc": "离线扫读、AI 问答、语音翻译、全科同步，白牌词典笔走量款。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "百元档词典笔已有真实走量，白牌价格底就在这里。",
+      "source": {
+        "label": "淘宝·词典笔",
+        "url": "https://mobile-phone.taobao.com/chanpin/fa2c1ca2d6e7ab994390c14353f48d4f.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "科大讯飞 2026 新款 AI 词典笔",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥198",
+      "desc": "4.15 寸 4GB，离线扫读、整句翻译、全科课本同步、名师视频，CCC 认证。",
+      "tags": [
+        "教育",
+        "电商"
+      ],
+      "verdict": "品牌词典笔压到 198，随身查词入口被硬件占死，自有产品不宜再做同功能硬件。",
+      "source": {
+        "label": "京东决策中心·讯飞词典笔",
+        "url": "https://dir.jd.com/wiki/jd-geo-detail-ke-da-xun-fei-2026-xin-kuan-zhi-neng-v1"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "讯飞 S90（256G）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥3,799（1 万+ 付款）",
+      "desc": "AI 1 对 1 辅导，幼小初高全科，赠 359 元延保卡。",
+      "tags": [
+        "教育",
+        "电商"
+      ],
+      "verdict": "3,800 档有 1 万+ 付款，是品牌学习机最硬的成交价位锚点。",
+      "source": {
+        "label": "淘宝·科大讯飞旗舰店",
+        "url": "https://mobile-phone.taobao.com/chanpin/a670fb5e79bb5064c77d1ace6ad9016fcf354e5f7f03e76ff2e0a70a0e489237c289c430cf0da2d9e42fd272ab6b4004.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "纽曼听力宝复读机",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥178",
+      "desc": "WiFi/蓝牙，随身听磨耳朵，小学初高中通用。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "听力熏听仍是百元内刚需小件，可做引流或赠品款。",
+      "source": {
+        "label": "淘宝·听力宝",
+        "url": "https://guangtao.taobao.com/topic-199801247.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "小霸王听力宝",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥259",
+      "desc": "跟读、单词记背、熏听机，小学初高中专用。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "老牌白牌在听力小件上仍有稳定价位段，可对照做定价。",
+      "source": {
+        "label": "淘宝·听力宝",
+        "url": "https://guangtao.taobao.com/topic-199801247.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "斑马摩比 AI 英语口语陪练机（2-8 岁）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥420/10 套起",
+      "desc": "儿童启蒙早教，磨耳朵口语对练，10 套起订。",
+      "tags": [
+        "教育",
+        "电商"
+      ],
+      "verdict": "低龄口语陪练已成独立品类，420 元档是白牌 ODM 报价线。",
+      "source": {
+        "label": "1688·陪练机批发",
+        "url": "https://s.1688.com/kq/-C5E3C1B7BBFA.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "4G 翻译对话口语陪练机（通话定位）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥98/800 套起",
+      "desc": "4G 通话定位，AI 陪伴机器人，英语口语对练，800 套起订。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "千元级 AI 陪伴机白牌压到百元内，纯硬件无内容没有差价空间。",
+      "source": {
+        "label": "1688·陪练机批发",
+        "url": "https://s.1688.com/kq/-C5E3C1B7BBFA.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "AI 口语陪练机（工厂直供）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥188",
+      "desc": "同声翻译、随身口语对练、实时语音翻译，1 套起订。",
+      "tags": [
+        "教育",
+        "电商"
+      ],
+      "verdict": "小批量起订 188 元，适合先打样验证交互，不压库存。",
+      "source": {
+        "label": "1688·陪练机批发",
+        "url": "https://s.1688.com/kq/-C5E3C1B7BBFA.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Polly the Parrot AI 语言玩偶（YC 背书）",
+      "cat": "toy",
+      "catLabel": "AI 玩具/玩偶",
+      "price": "$249 标准版（售罄）/ $999 创始人版（售罄）",
+      "desc": "对话式可理解输入，听后用目标语言回应并记忆词汇进度，无屏幕，30 天退货。",
+      "tags": [
+        "众筹",
+        "教育"
+      ],
+      "verdict": "海外预售形态，“无屏幕对话＋词汇进阶记忆”正是英语赛道要补的交互样本。",
+      "source": {
+        "label": "Parrot 官网·Polly",
+        "url": "https://www.parrotapp.com/shop/polly"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "DeepSeek+豆包 AI 陪伴机器狗",
+      "cat": "toy",
+      "catLabel": "AI 玩具/玩偶",
+      "price": "¥239（47 人付款）",
+      "desc": "英语闲聊、语音对话、自由编程、表情跳舞、故事陪伴。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "两百元档公版机器狗已带“英语对话”卖点，内容浅但铺货快，需避开正面价格战。",
+      "source": {
+        "label": "淘宝·豆包 AI 机器人",
+        "url": "https://guangtao.taobao.com/product-d77695349d8fcd2186a0292f3048759fc38e72f55fe093499b96715eceb45ab6.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "兼容 9686 科教编程积木（500+ 造型）",
+      "cat": "edu",
+      "catLabel": "教育教具",
+      "price": "¥35.72–58",
+      "desc": "APP 遥控编程，STEM 教具，校园合作款，多造型拼装。",
+      "tags": [
+        "教育",
+        "电商"
+      ],
+      "verdict": "几十元的编程积木是培训机构最通用的入门器材，可作为 PBL 项目配材。",
+      "source": {
+        "label": "1688·机器人动力批发",
+        "url": "https://s.1688.com/kq/-BBFAC6F7C8CBB6AFC1A6.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "宇星模王 15075 编程机械狗积木",
+      "cat": "edu",
+      "catLabel": "教育教具",
+      "price": "¥185",
+      "desc": "遥控拼装机械狗，电动编程，男孩益智拼装。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "积木＋遥控狗 185 元档，靠成品感走量，可做节日礼品款。",
+      "source": {
+        "label": "1688·机器人动力批发",
+        "url": "https://s.1688.com/kq/-BBFAC6F7C8CBB6AFC1A6.html"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Natura Interface Ring（KS，12-20 截止）",
+      "cat": "wear",
+      "catLabel": "AI 穿戴/眼镜",
+      "price": "$1,180,162 / 6,365 人（目标 59 倍）",
+      "desc": "语音 AI 代理、会议录音、口述、健康监测，2027-02 发货，可选 $9/月会员。",
+      "tags": [
+        "众筹",
+        "自用"
+      ],
+      "verdict": "戒指语音入口已被验证，付费会员制与本地模型路线可对照取舍。",
+      "source": {
+        "label": "The Top Voices·Interface Ring",
+        "url": "https://thetopvoices.com/news/natura-interface-ai-smart-ring-kickstarter-1-1m"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "PILO AI Ring（Yonder Arc，KS，12-24 截止）",
+      "cat": "wear",
+      "catLabel": "AI 穿戴/眼镜",
+      "price": "$572,244 / 392 人（1456%）",
+      "desc": "语音转文字、记录与召回、驱动 AI 代理，无订阅费，开放 SDK。",
+      "tags": [
+        "众筹",
+        "自用"
+      ],
+      "verdict": "开放 SDK＋无订阅，和本地 Ollama 自助路线同源，是最值得跟进的戒指样本。",
+      "source": {
+        "label": "BackerKit·PILO",
+        "url": "https://www.backerkit.com/projects/yonderarc/pilo-private-voice-input-for-everyday-ai"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "AROTI R2 AI 眼镜",
+      "cat": "wear",
+      "catLabel": "AI 穿戴/眼镜",
+      "price": "未公布（KS 推迟）",
+      "desc": "双目显示，Personal Agent 软件升级覆盖 R1/R2；KS 推迟，R1 以 Lite 保留。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "眼镜从“聊天”转向“把事办成”，个人 Agent 是下一波功能主线。",
+      "source": {
+        "label": "Manila Times·AROTI R2",
+        "url": "https://www.manilatimes.net/2026/12/14/tmt-newswire/globenewswire/aroti-announces-r2-ai-glasses-and-a-personal-agent-upgrade-for-both-r1-and-r2/2489834"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "MemoMind One 无摄像头 AI 眼镜（极米，KS 已收官）",
+      "cat": "wear",
+      "catLabel": "AI 穿戴/眼镜",
+      "price": "$399 标准 / $499 蔡司镜片",
+      "desc": "无摄像头隐私设计，双 micro-LED 2000nit，47g，16h 续航，AI 记录/翻译/提词。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "无摄像头＋百元美元档是国内眼镜可参考的隐私卖点，适合先买一台拆交互。",
+      "source": {
+        "label": "MemoMind 官网",
+        "url": "https://www.memo-mind.com/"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "太希 MARK0",
+      "cat": "exo",
+      "catLabel": "外骨骼/助行",
+      "price": "¥7,299",
+      "desc": "含动力源，双电池，整机 2.4kg，续航 2–5 小时。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "7,000 档动力款入门线，单腿助力体验可先买一台评估。",
+      "source": {
+        "label": "京东决策中心·代步机器人",
+        "url": "https://dir.jd.com/guide/jd-geo-guide-dai-bu-ji-qi-ren-v1"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "肯綮科技 πplus",
+      "cat": "exo",
+      "catLabel": "外骨骼/助行",
+      "price": "¥8,530",
+      "desc": "整机 1.5kg，单电机 30N，电池可拆卸，续航 2–5h、续航里程 6.12km。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "重量最轻的一档，适合仍有自主平衡能力、主要想走更远的中老人。",
+      "source": {
+        "label": "京东决策中心·代步机器人",
+        "url": "https://dir.jd.com/guide/jd-geo-guide-dai-bu-ji-qi-ren-v1"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "迈步 K1-MAX",
+      "cat": "exo",
+      "catLabel": "外骨骼/助行",
+      "price": "¥12,999",
+      "desc": "整机 1.8kg，左右腿助力，运动模式＋燃脂训练，电池可拆卸。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "万元档兼顾走路与腿部锻炼，定位偏康复训练与中老年健身。",
+      "source": {
+        "label": "京东决策中心·代步机器人",
+        "url": "https://dir.jd.com/guide/jd-geo-guide-dai-bu-ji-qi-ren-v1"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "XOWALKER 步行外骨骼",
+      "cat": "exo",
+      "catLabel": "外骨骼/助行",
+      "price": "$3,000 起（Basic $299 定金预留）",
+      "desc": "AI 步态自适应，跌倒检测 99.7%，Basic 髋部助力 6kg/8h，整机 8kg、14h 电池。",
+      "tags": [
+        "众筹"
+      ],
+      "verdict": "海外把动力外骨骼打到 $3,000 起步，传统 8 万–15 万美元价位被下探，值得盯交付反馈。",
+      "source": {
+        "label": "XOWALKER 官网",
+        "url": "https://xowalker.com/"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "name": "登山机器腿/膝盖助力器白牌（注意甄别）",
+      "cat": "exo",
+      "catLabel": "外骨骼/助行",
+      "price": "¥307–998",
+      "desc": "多为无电机被动弹力护膝，绑带助力抬腿；人民网报道过无电机“外骨骼”仅松紧带、虚假宣传案例。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "千元内多是被动护膝，标的“外骨骼”不可信；选品须区分有无电机/芯片/动力闭环。",
+      "source": {
+        "label": "淘宝·外骨骼助力行走器 / 人民网",
+        "url": "https://guangtao.taobao.com/topic-167007673"
+      }
+    },
     {
       "date": "2026-12-05",
       "name": "小猿学习机 T6Pro（KET/PET 剑桥标准）",
