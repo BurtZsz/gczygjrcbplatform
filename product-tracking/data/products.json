@@ -1,7 +1,354 @@
 {
-  "updated": "2026-12-20",
-  "note": "2026-12-20（星期日）选品 24 条：学习机/词典笔/听力宝 8、口语陪练与 AI 玩偶 5、编程积木教具 2、AI 戒指与眼镜 4、外骨骼与助行 5。价格均为当日页面价快照，以结算页为准。",
+  "updated": "2026-12-21",
+  "note": "2026-12-21（星期一）选品 21 条：教育硬件与教具 8、AI 玩具/玩偶 4、穿戴眼镜与翻译 4、外骨骼助行 1、影像家居与效率硬件 4。价格均为当日页面价快照，以结算页为准。",
   "items": [
+    {
+      "date": "2026-12-21",
+      "name": "小猿 AI 学习机 T7（左学右练）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥3,599（首发价）",
+      "desc": "12 月 16 日发布，同屏左右分区：左侧精准学、右侧个性练，学习机+学练机双模式，8000 册原版读物与剑桥英语分级。",
+      "tags": [
+        "电商",
+        "教育"
+      ],
+      "verdict": "把“讲”和“练”拆到一块屏的两半，形态值得抄；重点验它是单题讲解还是能跨步追问。",
+      "source": {
+        "label": "新浪财经·小猿 T7/X7 上市",
+        "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysw8110198.shtml"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "小猿 AI 学习机 X7",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥2,899（首发价）",
+      "desc": "同场发布的低配款，保留左学右练分区与教材同步练，屏幕与存储降档，面向小学阶段走量。",
+      "tags": [
+        "电商",
+        "教育"
+      ],
+      "verdict": "2,800 档就能拿到双分区形态，是同价位最直接的对照机；适合拿来测量家长对“形态”愿付多少。",
+      "source": {
+        "label": "新浪财经·小猿 T7/X7 上市",
+        "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkehysw8110198.shtml"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "优必选 AI 悟空 2 代",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥2,999（12/15–12/25 活动价）",
+      "desc": "人形陪伴机器人，6–12 岁，AI 对话、英语翻译、可编程动作与绘本伴读，京东 12 月 15 日开售。",
+      "tags": [
+        "电商",
+        "教育"
+      ],
+      "verdict": "人形+可编程是 PBL 的好载体，可以设计“教悟空说一句话”的项目；3,000 元门槛要配班课才卖得动。",
+      "source": {
+        "label": "京东·智能教育机器人",
+        "url": "https://www.jd.com/chanpin/2595895.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "百词斩 超级单词机（大屏内置流量）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥1,499",
+      "desc": "大屏单词机，内置流量免联网配置，扫学一体，小学到高中词库，主打“学练听测”闭环。",
+      "tags": [
+        "电商",
+        "教育"
+      ],
+      "verdict": "把背单词做成独立硬件还敢标 1,499，说明记忆类硬件有溢价空间；要验它的复习曲线是不是真算法。",
+      "source": {
+        "label": "淘宝·英语学习机",
+        "url": "https://mobile-phone.taobao.com/chanpin/95e4d1b5c9629d7a06952ec6d7ad1343c0dfb452633de34e16acfad13b652d37.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "美的 AI 学伴灯（海思+中国移动联合）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "未公布",
+      "desc": "护眼台灯+端侧视觉：骨骼点识别坐姿、低头趴桌即时提醒，手指指书页即可指尖查词，视觉数据不出设备。",
+      "tags": [
+        "教育"
+      ],
+      "verdict": "学习桌入口被家电巨头拿下，提醒我们入口在桌面上而不是在 App 里；价格一出就知道这条路能不能走量。",
+      "source": {
+        "label": "36氪·造灯潮与教育硬件",
+        "url": "https://36kr.com/p/4076516081750916"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "波比熊 T33 AI 英语时间精灵",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥199",
+      "desc": "AI 英语闹钟，AI 导师+同步教材+60 余种提醒，主打用英语唤醒和碎片熏听，700+ 人付款。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "199 元把“AI 口语+时间管理”压到玩具价，适合做低客单引流品，但内容深度撑不起课程。",
+      "source": {
+        "label": "淘宝·波比熊智能闹钟",
+        "url": "https://mobile-phone.taobao.com/chanpin/3cba8f78fc284a0543d847e6e3cc23a36601f34f851bdcc5b85b7897b252426f.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "鲸鱼机器人 AI Module 1（ENJOY AI 赛事件）",
+      "cat": "edu",
+      "catLabel": "教育教具",
+      "price": "¥1,599",
+      "desc": "模块化编程积木机器人，三种进阶编程方式，8 岁以上，ENJOY AI 赛事专用器材，官方旗舰店口径。",
+      "tags": [
+        "教育",
+        "电商"
+      ],
+      "verdict": "赛事专用件天然带家长买单理由，是 PBL 竞赛班的好底子；单价高，先按“租器材+卖课”试。",
+      "source": {
+        "label": "淘宝·鲸鱼机器人编程积木",
+        "url": "https://mobile-phone.taobao.com/chanpin/4fd635c399ec99a4aaa75e35bba4d8a076ccf5332a171175b4860b074aa5aaa7.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "1688 逻辑积木编程机器人（科教电动积木）",
+      "cat": "edu",
+      "catLabel": "教育教具",
+      "price": "¥104（2 盒起）",
+      "desc": "逻辑积木式编程机器人，电动模块拼装，无需屏幕即可做机关与传动，适合课堂小组件。",
+      "tags": [
+        "电商",
+        "教育"
+      ],
+      "verdict": "百元出头的机关套件，正好给追问链配一个“手上证据”：让孩子先做出结果，再回答为什么。",
+      "source": {
+        "label": "1688·机器人编程",
+        "url": "http://m.1688.com/jiage/-BBFAC6F7C8CBB1E0B3CC.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "1688 AI 智能挂件毛绒玩偶（豆包/ChatGPT）",
+      "cat": "toy",
+      "catLabel": "AI 玩具/玩偶",
+      "price": "¥245",
+      "desc": "毛绒挂件形态，可接豆包/ChatGPT，40 国语言、学习辅导、讲故事、情绪陪伴，一键唤醒 1s 响应。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "白牌已经把“大模型挂件”做到 245 元，做礼盒/伴手礼最划算；注意内容合规与续费成本。",
+      "source": {
+        "label": "1688·智能对话玩具",
+        "url": "https://s.1688.com/kq/-D6C7C4DCB6D4BBB0CDE6BEDF.html?beginPage=4"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "COCOMO 家庭陪伴机器人（Ludens AI）",
+      "cat": "toy",
+      "catLabel": "AI 玩具/玩偶",
+      "price": "$799（Founders Edition）",
+      "desc": "东京 Ludens AI 出品，会捉迷藏、说自造语言，主打“住进家里”而非干活，KS 目标 2 万美元已破 25 万，303 人支持，2027-01-17 截止。",
+      "tags": [
+        "众筹"
+      ],
+      "verdict": "它赌的是“情绪存在感”不是功能，众筹超额 12 倍说明这类叙事还有空间；教学价值基本为零。",
+      "source": {
+        "label": "Le Café du Geek·COCOMO 众筹",
+        "url": "https://lecafedugeek.fr/cocomo-robot-familial-ludens-ai-kickstarter/"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "MILLY POCKET AI 智能陪伴机器人（摩点）",
+      "cat": "toy",
+      "catLabel": "AI 玩具/玩偶",
+      "price": "¥1,846.66",
+      "desc": "明境造物在摩点发起的口袋级 AI 陪伴机器人，12 月 17 日结项，仅 5 名支持者、达成 6.16%。",
+      "tags": [
+        "众筹"
+      ],
+      "verdict": "反面样本：同形态项目正在死，光靠“陪伴”讲故事筹不到钱，众筹要给出可验证的具体场景。",
+      "source": {
+        "label": "摩点·MILLY POCKET",
+        "url": "https://me.modian.com/order_rate?pro_id=160852"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "VIVIFOCAL S1 自动变焦眼镜",
+      "cat": "wear",
+      "catLabel": "穿戴/眼镜",
+      "price": "HK$2,268 起",
+      "desc": "看多远就自动调多少度，11-18 上线 KS，1-2 截止；12-20 首批量产启动，筹资已破 300 万港币（目标 7.8 万）。",
+      "tags": [
+        "众筹",
+        "自用"
+      ],
+      "verdict": "近视+老花双人群的真痛点，超额 2,300% 是硬信号；值得订一副拆结构，看它怎么解决重量。",
+      "source": {
+        "label": "Gadget Terminal·VIVIFOCAL S1",
+        "url": "https://gadgetterminal.com/posts/vivifocal-s1-autofocus-glasses-kickstarter.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "小米 AI 眼镜 2 代（12 月中发布）",
+      "cat": "wear",
+      "catLabel": "穿戴/眼镜",
+      "price": "未公布（1 元预定）",
+      "desc": "小米 AI 眼镜旗舰新品，12 月 3 日起 1 元预定锁单，多个版本，与小米 18 标准版同期开售。",
+      "tags": [
+        "自用",
+        "电商"
+      ],
+      "verdict": "国内 AI 眼镜进入旗舰互卷，等价格落地再决定自用还是等二代降价，别在首发期当测试用户。",
+      "source": {
+        "label": "IT之家·小米 AI 眼镜旗舰预告",
+        "url": "https://m.weibo.cn/detail/5372134991858588"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "左点 血压手表（小米有品众筹）",
+      "cat": "wear",
+      "catLabel": "穿戴/健康",
+      "price": "¥779（众筹到手价）",
+      "desc": "24 小时动态血压监测，更精准更无感，小米有品众筹在售。",
+      "tags": [
+        "电商",
+        "自用"
+      ],
+      "verdict": "银发场景的真刚需，779 元可做“陪护包”里的配件；但要提醒用户它不是医疗器械。",
+      "source": {
+        "label": "小米有品·众筹",
+        "url": "https://m.xiaomiyoupin.com/w/crowdfundV3?_rt=weex&pageid=9433&sign=e50311198e28d0dff1c5d38d97ad1aee&pdl=jianyu&noDL=1"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "天外客 M80 AI 翻译机（2026 款）",
+      "cat": "wear",
+      "catLabel": "翻译/随身",
+      "price": "¥327",
+      "desc": "单屏 AI 翻译机，离线+拍照+同声翻译，面向出境旅游与外贸商务，200+ 人付款。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "327 元能离线翻译，比装 App 更适合送长辈和外贸客户；做礼赠渠道比做课程配件更合。",
+      "source": {
+        "label": "淘宝·英语单词翻译器",
+        "url": "https://mobile-phone.taobao.com/chanpin/f952a3cdda86b416862a1bbb7e6285c7dd826be6a7d4f6854dda46de9863702a.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "海尔 天悦 W1 外骨骼",
+      "cat": "exo",
+      "catLabel": "外骨骼/助行",
+      "price": "¥11,999",
+      "desc": "左右腿单独助力，AI 步态算法，行走助力 30–50%，5 档调节，续航 3–7 小时，最大 24N·m。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "海尔把外骨骼挂进家电渠道，渠道能力比参数更值得学；万元档仍属“子女给父母买”的决策链。",
+      "source": {
+        "label": "海尔官网·天悦 W1",
+        "url": "https://www.haier.com/robot/wggjqr/20260625_292314.shtml"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "影石 Insta360 Ace Pro 3",
+      "cat": "other",
+      "catLabel": "影像设备",
+      "price": "¥3,298 起（玩拍套装 4,598）",
+      "desc": "全球首款支持自动对焦的运动相机，徕卡 Summicron 主摄，10/14/22/50mm 可换镜头，1/1.1 英寸 8K 传感器。",
+      "tags": [
+        "自用",
+        "电商"
+      ],
+      "verdict": "拍课、拍项目、拍过程素材一台够用，是内容产能的实干工具；对我们是提效，不是选品。",
+      "source": {
+        "label": "新华网·影石 Ace Pro 3",
+        "url": "http://www.news.cn/tech/20261202/8f2418ecb455434794b47c8547a31e07/c.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "SwitchBot K11+ Pro 超薄扫拖机器人",
+      "cat": "other",
+      "catLabel": "智能家居",
+      "price": "$399.99",
+      "desc": "12,000Pa 吸力，超紧凑自动集尘基站，90 天免倒尘，双防缠绕刷，适合公寓与小户型。",
+      "tags": [
+        "自用"
+      ],
+      "verdict": "小空间家庭的合理选择，用来替换笨重基站；与教育业务无关，纯自用参考。",
+      "source": {
+        "label": "MacSources·SwitchBot K11+ Pro",
+        "url": "https://macsources.com/switchbot-launches-robot-vacuum-k11-pro/"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Rimo Recorder 卡片 AI 录音器",
+      "cat": "other",
+      "catLabel": "效率硬件",
+      "price": "¥16,800 日元（约 ¥790）",
+      "desc": "12 月 18 日发售，卡片型 30g，约 40 小时连续录音、64GB，对面对话与手机通话双模式，配套 AI 纪要服务。",
+      "tags": [
+        "自用",
+        "电商"
+      ],
+      "verdict": "日本 AI 纪要公司自己做硬件，形态比国内录音卡更轻；值得买一台对比转写质量与中文表现。",
+      "source": {
+        "label": "ケータイ Watch·Rimo Recorder",
+        "url": "https://k-tai.watch.impress.co.jp/docs/news/2165936.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "1688 AI 磁吸录音笔（ChatGPT 转写）",
+      "cat": "other",
+      "catLabel": "效率硬件",
+      "price": "¥260（100 台起批）",
+      "desc": "33g 磁吸机身，三麦降噪 5 米拾音，20 小时录音，App 内实时转写、93 种语言翻译与纪要总结，可贴牌。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "贴牌件已能一次做到转写+翻译+纪要，260 元百台起；做“课堂录音→要点”配套硬件成本很低。",
+      "source": {
+        "label": "1688·AI 磁吸录音笔",
+        "url": "http://m.1688.com/offer/1067689916039.html"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "name": "1688 智能遥控编程水弹 AI 机器狗",
+      "cat": "toy",
+      "catLabel": "AI 玩具/玩偶",
+      "price": "¥83.6（1 只起订）",
+      "desc": "四足机械狗外形，语音操控、智能编程、水弹发射、炫彩灯光与喷雾，48 小时发货。",
+      "tags": [
+        "电商"
+      ],
+      "verdict": "83.6 元的“机器狗”是玩具不是教具，编程只是按键动作；做低价引流可以，别当课程器材卖。",
+      "source": {
+        "label": "1688·科技机器人",
+        "url": "http://m.1688.com/jiage/-BFC6BCBCBBFAC6F7C8CB.html"
+      }
+    },
     {
       "date": "2026-12-20",
       "name": "作业帮 T60 Ultra（8+8+256G）",
