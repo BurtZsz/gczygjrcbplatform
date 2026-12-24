@@ -1,7 +1,344 @@
 {
-  "updated": "2026-12-21",
-  "note": "2026-12-21（星期一）选品 21 条：教育硬件与教具 8、AI 玩具/玩偶 4、穿戴眼镜与翻译 4、外骨骼助行 1、影像家居与效率硬件 4。价格均为当日页面价快照，以结算页为准。",
+  "updated": "2026-12-24",
+  "note": "2026-12-24 当日选品：教育硬件与教具优先，兼顾 AI 玩具与效率硬件；只收有可溯源出处、价格可查的条目。",
   "items": [
+    {
+      "date": "2026-12-24",
+      "name": "读书郎 全科 X7 点读笔（豆包大模型）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥699",
+      "desc": "内置豆包大模型，主打“无网开机可用”，一支笔覆盖查词、拍题、口语陪练、全科视频，幼小初高通用；同系列 X5 卖 ¥434 走量。",
+      "tags": [
+        "点读笔",
+        "豆包大模型",
+        "离线可用",
+        "走量款"
+      ],
+      "verdict": "电商卖得动：百元到七百的价格带完整，家长认“离线也能用”；教育线可把它当追问链的入口硬件；不必自购；众筹不必。",
+      "source": {
+        "label": "淘宝·读书郎点读机价格页",
+        "url": "https://mobile-phone.taobao.com/chanpin/ba22ecdd71474e191143ee50ecd6f4d4538d40c4e1edffee13483bf88e44c295.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "科大讯飞 英语宝 Pro 二代 EBOX Pro",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥839（64G）/ ¥939（128G）",
+      "desc": "讯飞双十二主推款，单词强化＋听力积累一体，屏幕直给“中考必背单词 02”进度，配耳机、挂绳、保护套。",
+      "tags": [
+        "英语",
+        "听力",
+        "背单词",
+        "讯飞"
+      ],
+      "verdict": "电商可卖：讯飞品牌在家长端有信任溢价；教育线可作“每日磨耳朵”配套硬件；自用价值一般；不建议众筹。",
+      "source": {
+        "label": "慢慢买·学习机行情（12-24 抓价）",
+        "url": "https://zhekou.manmanbuy.com/m/tag/xuexiji"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "音络 INNOTRIK 第三代 AUCTOPUS 口语陪练机",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥649",
+      "desc": "掌心大小的独立口语陪练设备：中英实时互译、语法实时纠错、生词本＋AI 造句、13 种音色、26+ 语言同声翻译。",
+      "tags": [
+        "口语陪练",
+        "独立设备",
+        "AI 纠错"
+      ],
+      "verdict": "适合电商卖：把“不敢开口”做成一个可摸到的硬件，比 App 好卖；可纳入教育线做口语环节的实体入口；自购一台试体验值得；众筹可试海外版。",
+      "source": {
+        "label": "淘宝·英语学习机价格页",
+        "url": "https://mobile-phone.taobao.com/chanpin/95e4d1b5c9629d7a06952ec6d7ad1343c0dfb452633de34e16acfad13b652d37.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "有道 听力宝 M7（128G）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥797（含国补）",
+      "desc": "口袋复读机＋古诗词＋英语听力，15 天试用政策，128G 本地资源，主打“磨耳朵”场景。",
+      "tags": [
+        "听力",
+        "复读机",
+        "国补"
+      ],
+      "verdict": "电商可卖：网易有道品牌＋国补价压到 800 以内；教育线适合做“听力输入”配套；自用意义不大；不建议众筹。",
+      "source": {
+        "label": "慢慢买·英语学习行情",
+        "url": "https://zhekou.manmanbuy.com/m/tag/yingyuxuexi"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "阿尔法蛋 听说宝 D1",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥929",
+      "desc": "外研通渠道的听说专用机，新教材同步听力播放器，针对中小学英语听力与口语练习。",
+      "tags": [
+        "听说",
+        "新教材同步",
+        "阿尔法蛋"
+      ],
+      "verdict": "电商可卖：绑定教材版本，家长决策快；教育线可做“教材同步”入口；不必自购；众筹无必要。",
+      "source": {
+        "label": "淘宝·阿尔法蛋价格页",
+        "url": "https://mobile-phone.taobao.com/chanpin/bf09bac8322868f27c316664ffee3c26.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "阿尔法蛋 学生耳机 D1 Ultra（耳返背书）",
+      "cat": "edu",
+      "catLabel": "教育硬件",
+      "price": "¥219",
+      "desc": "不入耳挂耳式，实时返听帮背书，85dB 安全音量限制，超轻机身；同系列普通版 ¥79。",
+      "tags": [
+        "耳返",
+        "背书",
+        "护耳",
+        "低价位"
+      ],
+      "verdict": "电商最容易走量的一款：219 元是家长随手买的价位；教育线可作背诵环节的“听觉闭环”道具；自购一副试用值得；不必众筹。",
+      "source": {
+        "label": "淘宝·阿尔法蛋价格页",
+        "url": "https://mobile-phone.taobao.com/chanpin/bf09bac8322868f27c316664ffee3c26.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "乐鑫 EchoEar 喵伴 桌面 AI 聊天机器人",
+      "cat": "other",
+      "catLabel": "AI 桌面玩具",
+      "price": "¥170–¥189",
+      "desc": "乐鑫开源的桌面语音机器人，接豆包语音对话，可当桌面宠物；淘宝已有大量“扣子/小智”复刻材料包与成品，单条 300+ 付款。",
+      "tags": [
+        "开源",
+        "桌面宠物",
+        "豆包",
+        "材料包"
+      ],
+      "verdict": "最适合自己做电商：成本百元级、开源可改、能挂“自己动手做”的故事；教育线可直接做成 PBL 手工项目（做一只会说话的猫）；自购一套拆解值得；众筹版可包装套件。",
+      "source": {
+        "label": "淘宝·桌宠机器人价格页",
+        "url": "https://mobile-phone.taobao.com/chanpin/0d49ef43b7c5011e7f326263673425ab.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Mini Pupper 4 开源四足（MangDang）",
+      "cat": "edu",
+      "catLabel": "教育机器人",
+      "price": "$369 起（Arduino 版 $429）",
+      "desc": "12-15 上 Kickstarter，自研 MD-300-150 三电机髋关节（65g），ROS 2 Jazzy＋强化学习训练代码＋浏览器 Sandbox＋技能商店，2027-03 发货，2027-01-29 截止。",
+      "tags": [
+        "开源",
+        "四足",
+        "强化学习",
+        "KS 在筹"
+      ],
+      "verdict": "教育线路标级产品：桌面级就能跑 sim-to-real，适合做高中/大学 PBL；电商可做套件代理；自购一台研究值得；本身已是众筹，可作选品参照而非再发起。",
+      "source": {
+        "label": "Innovation Essence 报道",
+        "url": "https://innovationessence.com/mini-pupper-4-a-three-motor-hip-brings-sim-to-real-rl-to-a-desk/"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Xiaomi 智能音箱 2 Pro",
+      "cat": "edu",
+      "catLabel": "AI 家居/陪伴",
+      "price": "¥599",
+      "desc": "球形＋陪伴屏，内置超级小爱＋大模型问答（查菜谱、学英语、解方程），儿童模式支持百科问答、学习提醒、故事创作、7 种方言；上市后一度断货，12-23 补货再售。",
+      "tags": [
+        "智能音箱",
+        "儿童陪伴",
+        "大模型",
+        "断货"
+      ],
+      "verdict": "电商可卖：599 元是家庭入口价，断货说明需求真实；教育线可当“家庭端”最便宜的 AI 入口；自购一台放书房合理；不必众筹。",
+      "source": {
+        "label": "新浪财经/IT之家",
+        "url": "https://finance.sina.com.cn/stock/t/2026-12-03/doc-inkavqee6357228.shtml"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "华硕 Adol Smart AI Doll 毛绒机器人",
+      "cat": "other",
+      "catLabel": "AI 陪伴玩偶",
+      "price": "¥499（云服务首年含，次年 ¥199/年）",
+      "desc": "143×136×140mm、230g，内置雷达感应有人靠近即主动打招呼，5 处触摸传感器＋六轴，阿里云大模型说话、MiniMax 出声，4G Cat.1＋WiFi，8 小时续航，花形 25W 磁吸充电。",
+      "tags": [
+        "陪伴玩偶",
+        "雷达感应",
+        "订阅制",
+        "大厂入局"
+      ],
+      "verdict": "电商极好卖：499 元＋大厂背书，且建立了 199/年的续费模型，是“硬件不赚钱、服务赚钱”的现成样板；教育线可借它的“主动打招呼”设计思路；自购一个研究交互值得；不必众筹。",
+      "source": {
+        "label": "Gizmochina",
+        "url": "https://www.gizmochina.com/2026/12/22/asus-adol-ai-plush-robot-launched-specs-price/"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "SwitchBot KATA Friends（Noa / Niko）",
+      "cat": "other",
+      "catLabel": "AI 陪伴宠物",
+      "price": "$699 / €599（美国订阅 $14.99/月）",
+      "desc": "会走的毛绒 AI 宠物，3–4kg，12 个触摸区，避障，端侧大模型保证断网也能反应；64G 存手势照片，3200mAh 自动回充。12-17 起美区现货。",
+      "tags": [
+        "陪伴宠物",
+        "端侧 LLM",
+        "会移动",
+        "订阅"
+      ],
+      "verdict": "适合电商引进做高端线：700 美元档已经有品牌占位，国内尚无对标；教育线价值中等（可做低龄陪伴）；自购偏贵；不必众筹。",
+      "source": {
+        "label": "HomeBotRadar",
+        "url": "https://homebotradar.com/updates/kata-friends-added-to-catalog/"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "AIBI 口袋机器人（LIVING AI）",
+      "cat": "other",
+      "catLabel": "AI 陪伴机器人",
+      "price": "¥2,299–¥3,280（淘宝现货）",
+      "desc": "EMO 同团队出品，别在衣领/口袋上的情感陪伴机器人，触摸互动、语音对话、碰一碰交换信息；淘宝已有租赁（8 元/天）与配件（衣装 ¥170）生态。",
+      "tags": [
+        "可穿戴机器人",
+        "情感陪伴",
+        "租赁模式"
+      ],
+      "verdict": "电商可卖但门槛高：2000–3000 元需要内容支撑；值得注意的是它的“租赁＋配件”二级生意，比卖整机更轻；教育线关联弱；不必众筹。",
+      "source": {
+        "label": "淘宝·aibi 口袋机器人价格页",
+        "url": "https://mobile-phone.taobao.com/chanpin/0bb9ca683fb315e4874a421077ae195e51f5436c1e25f82cc66d030121ae6395.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Casio Moflin 毛绒 AI 宠物",
+      "cat": "other",
+      "catLabel": "AI 陪伴宠物",
+      "price": "$429",
+      "desc": "掌心大小、不说话，只靠声音与动作表达情绪，约 50 天长出“个性”；被圣诞礼物清单列为第一位推荐。",
+      "tags": [
+        "陪伴宠物",
+        "不说话的 AI",
+        "礼物"
+      ],
+      "verdict": "电商可卖：卡西欧品牌＋“不聊天”的克制定位，正好反着做差异化；教育线参考它的“养成而非问答”思路；自购偏贵；不必众筹。",
+      "source": {
+        "label": "The Gadgeteer 圣诞 AI 玩具清单",
+        "url": "https://the-gadgeteer.com/2026/12/17/ai-toys-christmas-casio-moflin-robot-pets/"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "MiraMiga「可灵机」AI 人格桌面机",
+      "cat": "other",
+      "catLabel": "AI 桌面玩具",
+      "price": "¥249（摩点早鸟）",
+      "desc": "摩点在筹：AI 人格互动＋语音陪伴＋电子宠物成长＋长期记忆，可加 NFC 联名底座与手办；249 元含 2 小时语音时长。",
+      "tags": [
+        "摩点在筹",
+        "人格化",
+        "长期记忆",
+        "低价"
+      ],
+      "verdict": "电商可卖：249 元把“人格＋记忆”做成小机器，价格极低；注意它是“语音时长另计”的模式，续费设计值得抄；教育线可观察其人格养成玩法；众筹本身可做参照。",
+      "source": {
+        "label": "摩点·可灵机项目页",
+        "url": "http://zhongchou.modian.com/item/158505.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "贝恩施 AI 陪伴机器人（DeepSeek/豆包）",
+      "cat": "other",
+      "catLabel": "AI 玩具货源",
+      "price": "¥239（1688 一件代发）",
+      "desc": "1688 上贝恩施（诚信通 7 年、回头率 50%）的 AI 对话陪伴玩具，接 DeepSeek 与豆包，故事机＋早教机形态，同页白牌同类货 78–139 元。",
+      "tags": [
+        "1688",
+        "一件代发",
+        "白牌对照",
+        "走量"
+      ],
+      "verdict": "最适合做电商铺货：品牌货 239、白牌 78–139，价差就是利润空间；教育线可当“低龄入口”赠品；自购无意义；不必众筹。",
+      "source": {
+        "label": "1688·儿童智能陪伴机器人批发",
+        "url": "https://www.1688.com/chanpin/-B6F9CDAFD6C7C4DCC5E3B0E9BBFAC6F7C8CB.html"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Nothing Ear (note) AI 录音耳机",
+      "cat": "wear",
+      "catLabel": "AI 穿戴",
+      "price": "$199（含 12 个月 Essential Unlimited）",
+      "desc": "12-09 发布、12-15 开放购买；耳机本体就是录音笔＋笔记助手，含每月 300 分钟转写，超量订阅 $69.99/年（1200 分钟）或 $149.99/年（无限）。",
+      "tags": [
+        "AI 耳机",
+        "转写",
+        "订阅制",
+        "海外"
+      ],
+      "verdict": "值得关注但国内难卖：$199 的定价里塞了订阅，转写一停就废；教育线可借鉴“录音即笔记”的课堂场景；自购一副试用合理；不必众筹。",
+      "source": {
+        "label": "SoyaCincau",
+        "url": "https://soyacincau.com/2026/12/09/nothing-ear-note-wireless-earbuds-ai-recorder-notetaker/"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "讯飞 AI 录音笔 P1 / P1 Pro",
+      "cat": "other",
+      "catLabel": "AI 效率硬件",
+      "price": "¥19,800 / ¥29,800 日元（约 ¥900 / ¥1,360）",
+      "desc": "12-15 起进日本友都八喜、Bic Camera 等线下渠道；11 语言实时转写＋互译，录完自动摘要；P1 约 22.5g、25 小时录音，P1 Pro 3 英寸 OLED、3 麦克风、10 米拾音。",
+      "tags": [
+        "录音笔",
+        "转写",
+        "线下渠道",
+        "出海"
+      ],
+      "verdict": "电商可卖：讯飞在海外走“先线上再进家电量贩”的路径值得抄；教育线可做课堂记录配套；自购 P1 试用值得；众筹不必。",
+      "source": {
+        "label": "価格.com 新闻",
+        "url": "https://news.kakaku.com/prdnews/cd=kaden/ctcd=2077/id=161082/"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "name": "米家旅行箱 Pro",
+      "cat": "other",
+      "catLabel": "众筹爆款",
+      "price": "众筹 ¥699 / 日常 ¥799",
+      "desc": "小米有品众筹：Covestro PC 箱体、自研双轴承轮（耐磨为国标 6 倍）、6 系铝镁硅合金拉杆（1.8 万次拉合），20/24 英寸三色。",
+      "tags": [
+        "小米有品",
+        "众筹",
+        "供应链",
+        "参照"
+      ],
+      "verdict": "不是教育品，但值得当众筹样板看：一个行李箱靠“轮子和拉杆”两个零件的参数讲清价值；电商可卖；自购看需求；众筹打法可复用。",
+      "source": {
+        "label": "Gizmochina",
+        "url": "https://www.gizmochina.com/2026/12/12/xiaomi-begins-crowdfunding-for-its-new-mijia-suitcase-with-custom-dual-bearing-wheels/"
+      }
+    },
     {
       "date": "2026-12-21",
       "name": "小猿 AI 学习机 T7（左学右练）",
